@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    username: system
+    url: 'jdbc:oracle:thin:@10.120.170.31:1521:free'
+    driverClassName: oracle.jdbc.OracleDriver
+    password: root
+  jpa:
+    generate-ddl: 'true'
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.OracleDialect
+    hibernate:
+      ddl-auto: update
+
+  application:
+    name: 'transaction-management'
+
+server:
+  port: 9091
